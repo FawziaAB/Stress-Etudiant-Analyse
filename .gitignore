@@ -1,0 +1,20 @@
+
+# Données
+data/raw/*
+data/cleaned/*
+data/anonymized/*
+data/final/*
+!data/*/README.md
+
+# Environnements
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+
+# Systèmes
+.DS_Store
+Thumbs.db
+
+# Visualisations interactives
+visuals/*.html

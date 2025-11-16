@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+pyarrow
+jupyter
+scikit-learn
+python-dotenv
